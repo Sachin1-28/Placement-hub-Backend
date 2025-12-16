@@ -1,0 +1,11 @@
+rollno,email,firstName,lastName,phone,degree,department,year
+RVS11001,david@gmail.com,david,k,98765433210,B.E,CSE,2023
+RVS11002,mooven@gmail.com,moovendhiran,n,98765433210,B.E,CSE,2023
+RVS11003,tamil@gmail.com,tamil,s,98765433210,B.E,CSE,2023
+RVS11004,karthi@gmail.com,karthick,s,98765433210,Bsc,CS,2022
+RVS11005,kishore@gmail.com,kishore,k,98765433210,Bsc,CS,2023
+RVS11006,sheeba@gmail.com,sheeba,s,98765433210,Bsc,CS,2024
+RVS11007,priya@gmail.com,priya,p,98765433210,B.E,EEE,2023
+RVS11008,rahul@gmail.com,ragul,s,98765433210,B.E,EEE,2023
+RVS11009,sam@gmail.com,sam,k,98765433210,B.E,EEE,2023
+RVS11010,kumar@gmail.com,kumar,k,98765433210,MCA,MCA,2023
